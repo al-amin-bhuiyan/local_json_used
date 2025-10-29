@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Mohammad Shobuj",
+    "age": 25,
+    "country": "Bangladesh",
+    "image": "assets/images/1.jpg"
+  },
+  {
+    "name": "Mohammad Al-Amin Bhuiyan",
+    "age": 28,
+    "country": "Bangladesh",
+    "image": "assets/images/2.jpg"
+  },
+  {
+    "name": "Mohammad Bhuiyan Khan",
+    "age": 30,
+    "country": "Bangladesh",
+    "image": "assets/images/3.jpg"
+  }
+]
